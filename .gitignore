@@ -1,0 +1,29 @@
+﻿# .gitignore for PosStockApi
+
+# Build output
+bin/
+obj/
+
+# Temp downloaded .db files
+temp/
+
+# SECRET FILES - NEVER PUSH THESE
+secrets/
+secrets/google-service-account.json
+*.json.key
+
+# Environment specific
+appsettings.Development.json
+
+# SQLite files
+*.db
+*.sqlite
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
